@@ -1,0 +1,9 @@
+node_modules
+.git
+.env
+*.log
+docs
+mocks
+coverage
+answer-key.age
+CLAUDE.md

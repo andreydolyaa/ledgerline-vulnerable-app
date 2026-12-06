@@ -1,0 +1,98 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+  margin: 0;
+}
+.page {
+  max-width: 760px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px #0f172a14;
+}
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.invoice-header h1 {
+  margin: 0 0 8px;
+}
+.invoice-meta {
+  text-align: right;
+}
+.invoice-meta h2 {
+  margin: 0 0 8px;
+}
+.invoice-meta p {
+  margin: 2px 0;
+}
+.muted {
+  color: #64748b;
+}
+.bill-to {
+  margin: 32px 0;
+}
+.line-items {
+  width: 100%;
+  border-collapse: collapse;
+}
+.line-items th,
+.line-items td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+.line-items tfoot td {
+  font-weight: 700;
+  border-bottom: 0;
+}
+.num {
+  text-align: right !important;
+}
+.status {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+.status-paid {
+  background: #dcfce7;
+}
+.status-void {
+  background: #fee2e2;
+}
+.notes {
+  margin-top: 32px;
+}
+.actions {
+  margin-top: 32px;
+  text-align: right;
+}
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.banner {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #f1f5f9;
+}
+.banner-success {
+  background: #dcfce7;
+}
+.powered-by {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin-bottom: 40px;
+}

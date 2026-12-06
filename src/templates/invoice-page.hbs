@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice {{invoice.number}} · {{tenant.name}}</title>
+  <link rel="stylesheet" href="/invoice.css">
+</head>
+<body>
+  <main class="page">
+    {{#if (eq payment "success")}}<p class="banner banner-success">Thanks! Your payment is being processed.</p>{{/if}}
+    {{#if (eq payment "cancelled")}}<p class="banner">Payment cancelled. You can try again anytime.</p>{{/if}}
+
+    {{> invoice}}
+
+    {{#if payable}}
+      <p class="actions"><a class="button" href="/i/{{token}}/pay">Pay {{money invoice.totalCents invoice.currency}}</a></p>
+    {{/if}}
+  </main>
+  <footer class="powered-by">Sent with Ledgerline</footer>
+</body>
+</html>

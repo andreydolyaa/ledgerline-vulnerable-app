@@ -1,0 +1,11 @@
+name: security
+
+on: push
+
+
+jobs:
+  sca: 
+    runs-on: ubuntu-latest
+    steps:
+      - uses: action/checkout@v4
+      - run: npm audit --audit-level=high

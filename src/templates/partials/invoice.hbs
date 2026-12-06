@@ -1,0 +1,46 @@
+<section class="invoice">
+  <header class="invoice-header">
+    <div>
+      <h1>{{tenant.name}}</h1>
+      {{#if tenant.address}}<p class="muted">{{nl2br tenant.address}}</p>{{/if}}
+    </div>
+    <div class="invoice-meta">
+      <h2>Invoice {{invoice.number}}</h2>
+      <p>Issued {{date invoice.issueDate}}</p>
+      {{#if invoice.dueDate}}<p>Due {{date invoice.dueDate}}</p>{{/if}}
+      <p class="status status-{{invoice.status}}">{{invoice.status}}</p>
+    </div>
+  </header>
+
+  <div class="bill-to">
+    <h3>Bill to</h3>
+    <p>{{invoice.client.name}}</p>
+    {{#if invoice.client.address}}<p class="muted">{{nl2br invoice.client.address}}</p>{{/if}}
+  </div>
+
+  <table class="line-items">
+    <thead>
+      <tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr>
+    </thead>
+    <tbody>
+      {{#each invoice.lineItems}}
+        <tr>
+          <td>{{description}}</td>
+          <td class="num">{{quantity}}</td>
+          <td class="num">{{money unitPriceCents ../invoice.currency}}</td>
+          <td class="num">{{money (multiply quantity unitPriceCents) ../invoice.currency}}</td>
+        </tr>
+      {{/each}}
+    </tbody>
+    <tfoot>
+      <tr><td colspan="3">Total</td><td class="num">{{money invoice.totalCents invoice.currency}}</td></tr>
+    </tfoot>
+  </table>
+
+  {{#if invoice.notes}}
+    <div class="notes">
+      <h3>Notes</h3>
+      <p>{{nl2br invoice.notes}}</p>
+    </div>
+  {{/if}}
+</section>
