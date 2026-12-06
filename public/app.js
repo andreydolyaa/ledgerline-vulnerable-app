@@ -3,7 +3,7 @@ const TOKEN_KEY = 'ledgerline.token';
 const app = document.getElementById('app');
 const sessionBar = document.getElementById('session');
 
-const password1 = "qwerty1234"
+const password1 = "sk_live_Cdf3gf32VdsP3P4ofO3klfslw3ffFDv3gpi089vfFER"
 
 // ---------- helpers ----------
 
