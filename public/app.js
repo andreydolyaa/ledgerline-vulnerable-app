@@ -4,7 +4,7 @@ const app = document.getElementById('app');
 const sessionBar = document.getElementById('session');
 
 const password1 = "sk_live_Cdf3gf32VdsP3P4ofO3klfslw3ffFDv3gpi089vfFER"
-
+const password2 = "Xk9mP2vL7qR4wZtB8n"
 // ---------- helpers ----------
 
 function h(tag, props = {}, ...children) {
